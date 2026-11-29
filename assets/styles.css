@@ -225,11 +225,7 @@ blockquote.charter cite { display: block; margin-top: 1em; font-family: var(--sa
 .rules-meta div { display: flex; gap: 12px; }
 .rules-meta dt { color: var(--muted); font-weight: 600; min-width: 90px; }
 .rules-meta dd { margin: 0; color: var(--plum-deep); font-weight: 600; }
-.rules h2 { font-size: 1.6rem; scroll-margin-top: 120px; padding-top: 8px; border-top: 1px solid var(--line); }
-.rules-notice { padding: 16px 20px; background: var(--blush); border-left: 3px solid var(--rose); }
-.rules-toc { margin: 8px 0 40px; }
-.rules-toc ol { columns: 2 260px; column-gap: 32px; padding-left: 1.4em; margin: 0; font-size: .95rem; }
-.rules-toc li { margin-bottom: .3em; break-inside: avoid; }
+.rules h2 { font-size: 1.6rem; scroll-margin-top: 120px; }
 .table-wrap { overflow-x: auto; margin: 8px 0 20px; }
 .rules-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
 .rules-table th, .rules-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
