@@ -143,7 +143,6 @@ def footer() -> str:
           <li><a href="/events.html">Events</a></li>
           <li><a href="/donate.html">Donate</a></li>
           <li><a href="/contact.html">Contact</a></li>
-          <li><a href="/sweepstakes-rules.html">Sweepstakes Rules</a></li>
           <li><a href="/privacy.html">Privacy Policy</a></li>
         </ul>
       </nav>
