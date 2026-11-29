@@ -47,6 +47,8 @@ PAGES = [
      "Contact Israeli Mothers of Crown Heights Incorporated by email, phone or mail. Request assistance confidentially."),
     ("donate", "Donate", f"Donate | {ORG['short_name']}",
      "Support Jewish families in Crown Heights. Donations to Israeli Mothers of Crown Heights Incorporated (EIN 42-2644115) are tax-deductible to the extent allowed by law."),
+    ("sweepstakes-rules", None, f"Melave Malka Club Sweepstakes Rules | {ORG['short_name']}",
+     "Official rules and terms & conditions for the Melave Malka Club Sweepstakes 5787, sponsored by Israeli Mothers of Crown Heights. No purchase necessary."),
     ("privacy", None, f"Privacy Policy | {ORG['short_name']}",
      "Privacy policy for imothersofch.org."),
     ("404", None, f"Page Not Found | {ORG['short_name']}",
@@ -141,6 +143,7 @@ def footer() -> str:
           <li><a href="/events.html">Events</a></li>
           <li><a href="/donate.html">Donate</a></li>
           <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/sweepstakes-rules.html">Sweepstakes Rules</a></li>
           <li><a href="/privacy.html">Privacy Policy</a></li>
         </ul>
       </nav>

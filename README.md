@@ -15,6 +15,7 @@ It's a plain static site: HTML and CSS with a few lines of JavaScript, no framew
 | Events (photo gallery) | `events.html` |
 | Contact | `contact.html` |
 | Donate | `donate.html` |
+| Melave Malka Club Sweepstakes Rules (linked from the footer) | `sweepstakes-rules.html` |
 | Privacy Policy | `privacy.html` |
 | Not found | `404.html` |
 

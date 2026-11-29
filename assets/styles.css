@@ -218,6 +218,27 @@ blockquote.charter cite { display: block; margin-top: 1em; font-family: var(--sa
 .prose h2 { margin-top: 1.6em; font-size: 1.9rem; }
 .prose h2:first-child { margin-top: 0; }
 
+/* ---------- Sweepstakes rules ---------- */
+.rules-subtitle { font-size: 1.5rem; margin: 0; color: var(--rose); letter-spacing: .02em; }
+.rules-title { letter-spacing: .02em; }
+.rules-meta { margin: 20px 0 0; display: grid; gap: 4px; }
+.rules-meta div { display: flex; gap: 12px; }
+.rules-meta dt { color: var(--muted); font-weight: 600; min-width: 90px; }
+.rules-meta dd { margin: 0; color: var(--plum-deep); font-weight: 600; }
+.rules h2 { font-size: 1.6rem; scroll-margin-top: 120px; padding-top: 8px; border-top: 1px solid var(--line); }
+.rules-notice { padding: 16px 20px; background: var(--blush); border-left: 3px solid var(--rose); }
+.rules-toc { margin: 8px 0 40px; }
+.rules-toc ol { columns: 2 260px; column-gap: 32px; padding-left: 1.4em; margin: 0; font-size: .95rem; }
+.rules-toc li { margin-bottom: .3em; break-inside: avoid; }
+.table-wrap { overflow-x: auto; margin: 8px 0 20px; }
+.rules-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.rules-table th, .rules-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.rules-table thead th { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--plum-deep); border-bottom: 2px solid var(--plum); }
+.rules-table td:nth-child(2), .rules-table td:nth-child(3), .rules-table th:nth-child(2), .rules-table th:nth-child(3) { text-align: right; white-space: nowrap; }
+@media (max-width: 600px) { .rules-table { font-size: .95rem; } .rules-table th, .rules-table td { padding: 10px 6px; } .rules-table thead th { font-size: 1.05rem; } }
+.rules-address { margin: 0 0 1em; padding-left: 16px; border-left: 2px solid var(--champagne); }
+.rules-end { margin-top: 40px; font-style: italic; color: var(--muted); text-align: center; }
+
 /* ---------- Footer ---------- */
 .site-footer { background: var(--plum); color: var(--on-plum); padding: 40px 0 24px; font-size: .95rem; }
 .site-footer a { color: #fff; }
