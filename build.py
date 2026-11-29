@@ -182,7 +182,7 @@ def page(name: str, title: str, desc: str, body: str) -> str:
     }}
   }}
   </script>"""
-    robots = '\n  <meta name="robots" content="noindex">' if name == "404" else ""
+    robots = '\n  <meta name="robots" content="noindex, nofollow">' if name in ("404", "sweepstakes-rules") else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
